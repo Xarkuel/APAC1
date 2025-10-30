@@ -1,0 +1,31 @@
+{
+    "figures": [
+        {
+            "radi": 200,
+            "tipo": "cercle",
+            "color": "#FF00FF",
+            "x": -100,
+            "y": -100
+        },
+        {
+            "tipo": "rectangle",
+            "llarg": 100,
+            "color": "#0000FF",
+            "x": 50,
+            "alt": 150,
+            "y": 50
+        },
+        {
+            "tipo": "linia",
+            "color": "#00FF00",
+            "x": 300,
+            "y": 100,
+            "y2": 100,
+            "x2": 200
+        }
+    ],
+    "dimensions": {
+        "x": 800,
+        "y": 600
+    }
+}
